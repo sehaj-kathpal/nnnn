@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieGuide - Your Smart Food Partner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="STYLE.CSS">
+        
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i> FoodieGuide
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#meal-planning">Meal Planning</a></li>
+                <li><a href="#nutrition">Nutrition</a></li>
+                <li><a href="#waste-reduction">Waste Reduction</a></li>
+                <li><a href="#tracking">Tracking</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-secondary" onclick="openModal('login-modal')">Login</button>
+                <button class="btn btn-primary" onclick="openModal('signup-modal')">Sign Up</button>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating floating-1">
+            <i class="fas fa-apple-alt"></i>
+        </div>
+        <div class="floating floating-2">
+            <i class="fas fa-carrot"></i>
+        </div>
+        <div class="floating floating-3">
+            <i class="fas fa-bread-slice"></i>
+        </div>
+        <div class="hero-content">
+            <h1>Your Smart Foodie Partner for Healthy Living</h1>
+            <p>Track, plan, and optimize your nutrition with AI-powered insights</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-hero" onclick="openModal('signup-modal')">
+                    <i class="fas fa-rocket"></i> Get Started
+                </button>
+                <button class="btn btn-secondary btn-hero" onclick="openModal('login-modal')">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard">
+        <h2 class="section-title">Dashboard</h2>
+        <p class="section-subtitle">Your personalized nutrition overview and daily insights</p>
+
+        <div class="dashboard">
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Today's Calories</div>
+                    <div class="card-icon"><i class="fas fa-fire"></i></div>
+                </div>
+                <div class="card-value">1,850</div>
+                <div class="card-subtext">Goal: 2,200 cal</div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 84%;"></div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Protein</div>
+                    <div class="card-icon"><i class="fas fa-drumstick-bite"></i></div>
+                </div>
+                <div class="card-value">98g</div>
+                <div class="card-subtext">Goal: 120g</div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 82%;"></div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Carbs</div>
+                    <div class="card-icon"><i class="fas fa-bread-slice"></i></div>
+                </div>
+                <div class="card-value">210g</div>
+                <div class="card-subtext">Goal: 275g</div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 76%;"></div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Fat</div>
+                    <div class="card-icon"><i class="fas fa-cheese"></i></div>
+                </div>
+                <div class="card-value">65g</div>
+                <div class="card-subtext">Goal: 73g</div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 89%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="meal-suggestions">
+            <h3 class="section-title">Today's Meal Suggestions</h3>
+            <div class="meal-cards">
+                <div class="meal-card">
+                    <img src="https://images.unsplash.com/photo-1533134486753-c833f0ed4866?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Breakfast" class="meal-img">
+                    <div class="meal-content">
+                        <h3 class="meal-title">Protein Pancakes</h3>
+                        <p class="meal-description">High protein breakfast to fuel your morning</p>
+                        <div class="meal-nutrition">
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">420</div>
+                                <div class="nutrition-label">Calories</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">32g</div>
+                                <div class="nutrition-label">Protein</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">45g</div>
+                                <div class="nutrition-label">Carbs</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">12g</div>
+                                <div class="nutrition-label">Fat</div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%;">Add to Meal Plan</button>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Lunch" class="meal-img">
+                    <div class="meal-content">
+                        <h3 class="meal-title">Grilled Chicken Salad</h3>
+                        <p class="meal-description">Fresh and nutritious lunch option</p>
+                        <div class="meal-nutrition">
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">380</div>
+                                <div class="nutrition-label">Calories</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">35g</div>
+                                <div class="nutrition-label">Protein</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">18g</div>
+                                <div class="nutrition-label">Carbs</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">18g</div>
+                                <div class="nutrition-label">Fat</div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%;">Add to Meal Plan</button>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Dinner" class="meal-img">
+                    <div class="meal-content">
+                        <h3 class="meal-title">Salmon with Quinoa</h3>
+                        <p class="meal-description">Omega-3 rich dinner for recovery</p>
+                        <div class="meal-nutrition">
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">520</div>
+                                <div class="nutrition-label">Calories</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">38g</div>
+                                <div class="nutrition-label">Protein</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">42g</div>
+                                <div class="nutrition-label">Carbs</div>
+                            </div>
+                            <div class="nutrition-item">
+                                <div class="nutrition-value">22g</div>
+                                <div class="nutrition-label">Fat</div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%;">Add to Meal Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-card" style="margin-top: 3rem;">
+            <div class="card-header">
+                <div class="card-title">Weekly Progress</div>
+                <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+            </div>
+            <div class="card-value" style="font-size: 1.5rem;">1.2 lbs lost</div>
+            <div class="card-subtext">Keep up the great work!</div>
+            <div style="display: flex; justify-content: space-between; margin-top: 1rem;">
+                <div style="text-align: center;">
+                    <div style="font-weight: 600;">Mon</div>
+                    <div style="font-size: 0.8rem; color: #7f8c8d;">-0.2</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-weight: 600;">Tue</div>
+                    <div style="font-size: 0.8rem; color: #7f8c8d;">+0.1</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-weight: 600;">Wed</div>
+                    <div style="font-size: 0.8rem; color: #7f8c8d;">-0.4</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-weight: 600;">Thu</div>
+                    <div style="font-size: 0.8rem; color: #7f8c8d;">-0.3</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-weight: 600;">Fri</div>
+                    <div style="font-size: 0.8rem; color: #7f8c8d;">-0.2</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-weight: 600;">Sat</div>
+                    <div style="font-size: 0.8rem; color: #7f8c8d;">+0.1</div>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-weight: 600;">Sun</div>
+                    <div style="font-size: 0.8rem; color: #7f8c8d;">-0.3</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meal Planning Section -->
+    <section id="meal-planning">
+        <h2 class="section-title">Smart Meal Planning</h2>
+        <p class="section-subtitle">Create personalized meal plans based on your goals and preferences</p>
+
+        <div class="meal-planning">
+            <h3 style="margin-bottom: 1rem;">Customize Your Meal Plan</h3>
+            <div class="planning-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="veg">Vegetarian</button>
+                <button class="filter-btn" data-filter="vegan">Vegan</button>
+                <button class="filter-btn" data-filter="keto">Keto</button>
+                <button class="filter-btn" data-filter="paleo">Paleo</button>
+                <button class="filter-btn" data-filter="high-protein">High Protein</button>
+                <button class="filter-btn" data-filter="low-carb">Low Carb</button>
+            </div>
+
+            <div class="meal-plan-grid">
+                <div class="plan-day">
+                    <div class="plan-day-header">
+                        <span>Monday</span>
+                        <span>2,150 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Breakfast: Oatmeal with Berries</span>
+                        <span class="plan-meal-calories">320 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Lunch: Chicken Salad</span>
+                        <span class="plan-meal-calories">420 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Greek Yogurt</span>
+                        <span class="plan-meal-calories">180 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Dinner: Salmon & Veggies</span>
+                        <span class="plan-meal-calories">520 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Protein Shake</span>
+                        <span class="plan-meal-calories">210 cal</span>
+                    </div>
+                    <button class="add-meal-btn">
+                        <i class="fas fa-plus"></i> Add Meal
+                    </button>
+                </div>
+
+                <div class="plan-day">
+                    <div class="plan-day-header">
+                        <span>Tuesday</span>
+                        <span>2,200 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Breakfast: Protein Pancakes</span>
+                        <span class="plan-meal-calories">420 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Lunch: Turkey Wrap</span>
+                        <span class="plan-meal-calories">380 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Apple & Almonds</span>
+                        <span class="plan-meal-calories">220 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Dinner: Lean Beef & Sweet Potato</span>
+                        <span class="plan-meal-calories">580 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Cottage Cheese</span>
+                        <span class="plan-meal-calories">160 cal</span>
+                    </div>
+                    <button class="add-meal-btn">
+                        <i class="fas fa-plus"></i> Add Meal
+                    </button>
+                </div>
+
+                <div class="plan-day">
+                    <div class="plan-day-header">
+                        <span>Wednesday</span>
+                        <span>2,180 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Breakfast: Avocado Toast</span>
+                        <span class="plan-meal-calories">350 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Lunch: Tuna Salad</span>
+                        <span class="plan-meal-calories">400 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Protein Bar</span>
+                        <span class="plan-meal-calories">200 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Dinner: Chicken Stir-fry</span>
+                        <span class="plan-meal-calories">550 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Banana</span>
+                        <span class="plan-meal-calories">120 cal</span>
+                    </div>
+                    <button class="add-meal-btn">
+                        <i class="fas fa-plus"></i> Add Meal
+                    </button>
+                </div>
+
+                <div class="plan-day">
+                    <div class="plan-day-header">
+                        <span>Thursday</span>
+                        <span>2,250 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Breakfast: Smoothie Bowl</span>
+                        <span class="plan-meal-calories">380 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Lunch: Quinoa Bowl</span>
+                        <span class="plan-meal-calories">450 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Hard Boiled Eggs</span>
+                        <span class="plan-meal-calories">170 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Dinner: Pork Chops & Rice</span>
+                        <span class="plan-meal-calories">600 cal</span>
+                    </div>
+                    <div class="plan-meal">
+                        <span class="plan-meal-name">Snack: Dark Chocolate</span>
+                        <span class="plan-meal-calories">150 cal</span>
+                    </div>
+                    <button class="add-meal-btn">
+                        <i class="fas fa-plus"></i> Add Meal
+                    </button>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center;">
+                <button class="btn btn-primary">
+                    <i class="fas fa-file-pdf"></i> Export as PDF
+                </button>
+                <button class="btn btn-secondary">
+                    <i class="fas fa-file-excel"></i> Export as Excel
+                </button>
+                <button class="btn btn-secondary">
+                    <i class="fas fa-shopping-cart"></i> Generate Shopping List
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutritional Guidance Section -->
+    <section id="nutrition">
+        <h2 class="section-title">Nutritional Guidance</h2>
+        <p class="section-subtitle">Learn about nutrients and make informed food choices</p>
+
+        <div class="nutrition-cards">
+            <div class="nutrition-card">
+                <div class="nutrition-card-header">
+                    <h3 class="nutrition-card-title">Macronutrients</h3>
+                </div>
+                <div class="nutrition-card-body">
+                    <ul class="nutrition-list">
+                        <li>
+                            <span>Protein</span>
+                            <span>4 calories per gram</span>
+                        </li>
+                        <li>
+                            <span>Carbohydrates</span>
+                            <span>4 calories per gram</span>
+                        </li>
+                        <li>
+                            <span>Fat</span>
+                            <span>9 calories per gram</span>
+                        </li>
+                        <li>
+                            <span>Alcohol</span>
+                            <span>7 calories per gram</span>
+                        </li>
+                    </ul>
+                    <p style="margin-top: 1rem; color: #7f8c8d; font-size: 0.9rem;">
+                        Macronutrients provide energy and are needed in large amounts. Balance is key for optimal health and performance.
+                    </p>
+                </div>
+            </div>
+
+            <div class="nutrition-card">
+                <div class="nutrition-card-header" style="background-color: var(--secondary);">
+                    <h3 class="nutrition-card-title">Micronutrients</h3>
+                </div>
+                <div class="nutrition-card-body">
+                    <ul class="nutrition-list">
+                        <li>
+                            <span>Vitamins</span>
+                            <span>A, C, D, E, K, B-complex</span>
+                        </li>
+                        <li>
+                            <span>Minerals</span>
+                            <span>Calcium, Iron, Zinc, Magnesium</span>
+                        </li>
+                        <li>
+                            <span>Antioxidants</span>
+                            <span>Fight free radicals</span>
+                        </li>
+                        <li>
+                            <span>Phytochemicals</span>
+                            <span>Plant compounds with benefits</span>
+                        </li>
+                    </ul>
+                    <p style="margin-top: 1rem; color: #7f8c8d; font-size: 0.9rem;">
+                        Micronutrients are essential for body functions but needed in smaller amounts. Eat a variety of colorful foods to get them all.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="food-search">
+            <h3 style="margin-bottom: 1rem;">Know Your Food</h3>
+            <p style="color: #7f8c8d; margin-bottom: 1.5rem;">Search for any food to see its nutritional value</p>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search for a food (e.g., apple, chicken breast, rice)" id="food-search-input">
+                <button class="search-btn" onclick="searchFood()">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div class="food-results" id="food-results">
+                <div class="food-result-item">
+                    <div>
+                        <div class="food-name">Apple (medium)</div>
+                        <div class="food-nutrition">95 calories, 0.5g protein, 25g carbs, 0.3g fat</div>
+                    </div>
+                </div>
+                <div class="food-result-item">
+                    <div>
+                        <div class="food-name">Banana (medium)</div>
+                        <div class="food-nutrition">105 calories, 1.3g protein, 27g carbs, 0.4g fat</div>
+                    </div>
+                </div>
+                <div class="food-result-item">
+                    <div>
+                        <div class="food-name">Chicken Breast (100g)</div>
+                        <div class="food-nutrition">165 calories, 31g protein, 0g carbs, 3.6g fat</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-card" style="margin-top: 3rem;">
+            <div class="card-header">
+                <div class="card-title">Personalized Tips</div>
+                <div class="card-icon"><i class="fas fa-lightbulb"></i></div>
+            </div>
+            <div style="padding: 1rem 0;">
+                <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                    <i class="fas fa-check-circle" style="color: var(--success); margin-right: 1rem;"></i>
+                    <div>You're meeting your daily fiber goal! Great job for digestive health.</div>
+                </div>
+                <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                    <i class="fas fa-exclamation-circle" style="color: var(--warning); margin-right: 1rem;"></i>
+                    <div>You need more protein today. Try adding a protein shake or Greek yogurt.</div>
+                </div>
+                <div style="display: flex; align-items: center;">
+                    <i class="fas fa-info-circle" style="color: var(--info); margin-right: 1rem;"></i>
+                    <div>Your sodium intake is slightly high. Consider reducing processed foods.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Waste Reduction Section -->
+    <section id="waste-reduction">
+        <h2 class="section-title">Food Waste Reduction</h2>
+        <p class="section-subtitle">Tips and tools to minimize food waste and save money</p>
+
+        <div class="waste-tips">
+            <div class="waste-tip-card">
+                <div class="waste-tip-icon">
+                    <i class="fas fa-thermometer-half"></i>
+                </div>
+                <h3 class="waste-tip-title">Proper Storage</h3>
+                <p class="waste-tip-description">Store fruits and vegetables separately to prevent premature ripening. Keep herbs in a glass of water like flowers.</p>
+            </div>
+
+            <div class="waste-tip-card">
+                <div class="waste-tip-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3 class="waste-tip-title">First In, First Out</h3>
+                <p class="waste-tip-description">Organize your pantry and fridge so older items are used first. Label items with purchase dates.</p>
+            </div>
+
+            <div class="waste-tip-card">
+                <div class="waste-tip-icon">
+                    <i class="fas fa-cookie-bite"></i>
+                </div>
+                <h3 class="waste-tip-title">Repurpose Leftovers</h3>
+                <p class="waste-tip-description">Transform leftovers into new meals. Yesterday's roasted vegetables become today's soup or frittata.</p>
+            </div>
+
+            <div class="waste-tip-card">
+                <div class="waste-tip-icon">
+                    <i class="fas fa-shopping-basket"></i>
+                </div>
+                <h3 class="waste-tip-title">Smart Shopping</h3>
+                <p class="waste-tip-description">Buy only what you need. Make a shopping list and stick to it. Avoid bulk purchases for perishables.</p>
+            </div>
+        </div>
+
+        <div class="leftover-recipes">
+            <h3 style="margin-bottom: 1.5rem;">Recipes Using Leftovers</h3>
+            <div class="recipe-grid">
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Leftover Salad" class="recipe-img">
+                    <div class="recipe-content">
+                        <h4 class="recipe-title">Leftover Veggie Salad</h4>
+                        <p class="recipe-ingredients">Uses: leftover roasted vegetables, grains, greens</p>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1587574293340-e1df0ebd230e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Veggie Frittata" class="recipe-img">
+                    <div class="recipe-content">
+                        <h4 class="recipe-title">Veggie Frittata</h4>
+                        <p class="recipe-ingredients">Uses: leftover vegetables, eggs, cheese</p>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Vegetable Soup" class="recipe-img">
+                    <div class="recipe-content">
+                        <h4 class="recipe-title">Hearty Vegetable Soup</h4>
+                        <p class="recipe-ingredients">Uses: leftover vegetables, broth, beans</p>
+                    </div>
+                </div>
+
+                <div class="recipe-card">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Bread Pudding" class="recipe-img">
+                    <div class="recipe-content">
+                        <h4 class="recipe-title">Bread Pudding</h4>
+                        <p class="recipe-ingredients">Uses: stale bread, eggs, milk, sweetener</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="expiry-tracker">
+            <h3 style="margin-bottom: 1.5rem;">Food Expiry Tracker</h3>
+            <div class="add-expiry-form">
+                <input type="text" class="form-control" placeholder="Food item" id="expiry-item">
+                <input type="date" class="form-control" id="expiry-date">
+                <button class="btn btn-primary" onclick="addExpiryItem()">
+                    <i class="fas fa-plus"></i> Add
+                </button>
+            </div>
+            <div class="expiry-list" id="expiry-list">
+                <div class="expiry-item expiring-soon">
+                    <div class="expiry-days">2</div>
+                    <div class="expiry-item-name">Milk</div>
+                    <div class="expiry-date">Expires: May 15, 2023</div>
+                </div>
+                <div class="expiry-item">
+                    <div class="expiry-days">7</div>
+                    <div class="expiry-item-name">Eggs</div>
+                    <div class="expiry-date">Expires: May 20, 2023</div>
+                </div>
+                <div class="expiry-item">
+                    <div class="expiry-days">14</div>
+                    <div class="expiry-item-name">Yogurt</div>
+                    <div class="expiry-date">Expires: May 27, 2023</div>
+                </div>
+                <div class="expiry-item expired">
+                    <div class="expiry-days">-1</div>
+                    <div class="expiry-item-name">Spinach</div>
+                    <div class="expiry-date">Expired: May 12, 2023</div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem; background-color: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                <h4 style="margin-bottom: 1rem;">Gamification: Save Food Challenge</h4>
+                <p style="color: #7f8c8d; margin-bottom: 1rem;">Track how many meals you've saved from waste this week</p>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="flex: 1;">
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 60%; background-color: var(--secondary);"></div>
+                        </div>
+                    </div>
+                    <div style="font-weight: 600;">3/5 meals</div>
+                </div>
+                <p style="margin-top: 1rem; color: #7f8c8d; font-size: 0.9rem;">Save 2 more meals this week to earn the "Food Saver" badge!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Tracking & Progress Section -->
+    <section id="tracking">
+        <h2 class="section-title">Daily Tracking & Progress</h2>
+        <p class="section-subtitle">Log your meals and monitor your nutrition and fitness journey</p>
+
+        <div class="tracking-tabs">
+            <div class="tracking-tab active" onclick="switchTab('meal-log')">Meal Log</div>
+            <div class="tracking-tab" onclick="switchTab('progress')">Progress Charts</div>
+            <div class="tracking-tab" onclick="switchTab('habits')">Habit Tracker</div>
+        </div>
+
+        <div class="tracking-content active" id="meal-log">
+            <div class="meal-log-form">
+                <h3 style="margin-bottom: 1.5rem;">Add a Meal</h3>
+                <div class="meal-type-selector">
+                    <button class="meal-type-btn active" data-meal="breakfast">Breakfast</button>
+                    <button class="meal-type-btn" data-meal="lunch">Lunch</button>
+                    <button class="meal-type-btn" data-meal="dinner">Dinner</button>
+                    <button class="meal-type-btn" data-meal="snack">Snack</button>
+                </div>
+
+                <div class="food-input-container">
+                    <input type="text" class="food-input" placeholder="Search for a food or scan barcode" id="meal-food-input">
+                    <div class="food-suggestions" id="meal-food-suggestions">
+                        <div class="food-suggestion-item">Oatmeal with Berries (1 bowl)</div>
+                        <div class="food-suggestion-item">Greek Yogurt (1 cup)</div>
+                        <div class="food-suggestion-item">Banana (1 medium)</div>
+                        <div class="food-suggestion-item">Whole Wheat Toast (2 slices)</div>
+                    </div>
+                </div>
+
+                <div class="nutrition-inputs">
+                    <div class="form-group">
+                        <label>Calories</label>
+                        <input type="number" class="form-control" placeholder="0" id="meal-calories">
+                    </div>
+                    <div class="form-group">
+                        <label>Protein (g)</label>
+                        <input type="number" class="form-control" placeholder="0" id="meal-protein">
+                    </div>
+                    <div class="form-group">
+                        <label>Carbs (g)</label>
+                        <input type="number" class="form-control" placeholder="0" id="meal-carbs">
+                    </div>
+                    <div class="form-group">
+                        <label>Fat (g)</label>
+                        <input type="number" class="form-control" placeholder="0" id="meal-fat">
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" style="width: 100%;" onclick="addMeal()">
+                    <i class="fas fa-plus"></i> Add Meal
+                </button>
+            </div>
+
+            <div style="background-color: var(--white); border-radius: 10px; padding: 2rem; box-shadow: var(--shadow);">
+                <h3 style="margin-bottom: 1.5rem;">Today's Meals</h3>
+                <div style="display: grid; gap: 1rem;">
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <div style="font-weight: 600;">Breakfast</div>
+                            <div style="color: #7f8c8d;">420 cal</div>
+                        </div>
+                        <div style="color: #7f8c8d; font-size: 0.9rem;">Protein Pancakes with Berries</div>
+                        <div style="display: flex; gap: 1rem; margin-top: 0.5rem; font-size: 0.9rem;">
+                            <div>P: 32g</div>
+                            <div>C: 45g</div>
+                            <div>F: 12g</div>
+                        </div>
+                    </div>
+
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <div style="font-weight: 600;">Lunch</div>
+                            <div style="color: #7f8c8d;">380 cal</div>
+                        </div>
+                        <div style="color: #7f8c8d; font-size: 0.9rem;">Grilled Chicken Salad</div>
+                        <div style="display: flex; gap: 1rem; margin-top: 0.5rem; font-size: 0.9rem;">
+                            <div>P: 35g</div>
+                            <div>C: 18g</div>
+                            <div>F: 18g</div>
+                        </div>
+                    </div>
+
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <div style="font-weight: 600;">Snack</div>
+                            <div style="color: #7f8c8d;">180 cal</div>
+                        </div>
+                        <div style="color: #7f8c8d; font-size: 0.9rem;">Greek Yogurt with Honey</div>
+                        <div style="display: flex; gap: 1rem; margin-top: 0.5rem; font-size: 0.9rem;">
+                            <div>P: 20g</div>
+                            <div>C: 20g</div>
+                            <div>F: 2g</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tracking-content" id="progress">
+            <div class="progress-charts">
+                <div class="chart-container">
+                    <h3 class="chart-title">Daily Calories</h3>
+                    <canvas id="calories-chart"></canvas>
+                </div>
+
+                <div class="chart-container">
+                    <h3 class="chart-title">Macro Breakdown</h3>
+                    <canvas id="macro-chart"></canvas>
+                </div>
+            </div>
+
+            <div style="background-color: var(--white); border-radius: 10px; padding: 2rem; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1.5rem;">Weekly Weight Change</h3>
+                <canvas id="weight-chart" style="height: 300px;"></canvas>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">AI Suggestions</div>
+                    <div class="card-icon"><i class="fas fa-robot"></i></div>
+                </div>
+                <div style="padding: 1rem 0;">
+                    <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                        <i class="fas fa-arrow-up" style="color: var(--success); margin-right: 1rem;"></i>
+                        <div>Your protein intake has increased by 15% this week. Great job for muscle recovery!</div>
+                    </div>
+                    <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                        <i class="fas fa-arrow-down" style="color: var(--warning); margin-right: 1rem;"></i>
+                        <div>Your calorie intake was below goal on 3 days this week. Consider adding healthy snacks.</div>
+                    </div>
+                    <div style="display: flex; align-items: center;">
+                        <i class="fas fa-balance-scale" style="color: var(--info); margin-right: 1rem;"></i>
+                        <div>Your carb-to-protein ratio is optimal for your fitness goals. Keep it up!</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tracking-content" id="habits">
+            <div class="habit-tracker">
+                <h3 style="margin-bottom: 1rem;">Healthy Eating Streak</h3>
+                <p style="color: #7f8c8d; margin-bottom: 1.5rem;">Track your daily healthy eating habits</p>
+
+                <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                    <div>
+                        <div style="font-size: 2rem; font-weight: 700;">7 days</div>
+                        <div style="color: #7f8c8d;">Current streak</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2rem; font-weight: 700;">14 days</div>
+                        <div style="color: #7f8c8d;">Longest streak</div>
+                    </div>
+                </div>
+
+                <div class="habit-grid">
+                    <div class="habit-day">Mon</div>
+                    <div class="habit-day completed">Tue</div>
+                    <div class="habit-day completed">Wed</div>
+                    <div class="habit-day completed">Thu</div>
+                    <div class="habit-day completed">Fri</div>
+                    <div class="habit-day completed">Sat</div>
+                    <div class="habit-day today">Sun</div>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <h4 style="margin-bottom: 1rem;">Daily Habits</h4>
+                    <div style="display: grid; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <input type="checkbox" id="habit-water" checked>
+                            <label for="habit-water" style="flex: 1;">Drink 8 glasses of water</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <input type="checkbox" id="habit-veggies" checked>
+                            <label for="habit-veggies" style="flex: 1;">Eat 5 servings of fruits/vegetables</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <input type="checkbox" id="habit-protein">
+                            <label for="habit-protein" style="flex: 1;">Meet protein goal</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <input type="checkbox" id="habit-sugar" checked>
+                            <label for="habit-sugar" style="flex: 1;">Limit added sugar to <25g</label>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <input type="checkbox" id="habit-processed">
+                            <label for="habit-processed" style="flex: 1;">Avoid processed foods</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem; background-color: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                    <h4 style="margin-bottom: 1rem;">Achievements</h4>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <div style="text-align: center;">
+                            <div style="width: 60px; height: 60px; background-color: var(--primary); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem;">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div style="font-size: 0.9rem;">7-Day Streak</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="width: 60px; height: 60px; background-color: var(--secondary); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem;">
+                                <i class="fas fa-apple-alt"></i>
+                            </div>
+                            <div style="font-size: 0.9rem;">Fruit Lover</div>
+                        </div>
+                        <div style="text-align: center;">
+                            <div style="width: 60px; height: 60px; background-color: var(--info); color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem;">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <div style="font-size: 0.9rem;">Hydration Hero</div>
+                        </div>
+                        <div style="text-align: center; opacity: 0.5;">
+                            <div style="width: 60px; height: 60px; background-color: #ddd; color: var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem;">
+                                <i class="fas fa-lock"></i>
+                            </div>
+                            <div style="font-size: 0.9rem;">30-Day Master</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community & Special Content Section -->
+    <section id="community">
+        <h2 class="section-title">Community & Special Content</h2>
+        <p class="section-subtitle">Connect with others and access specialized content for your needs</p>
+
+        <div class="community-tabs">
+            <div class="community-tab active" onclick="switchCommunityTab('forum')">Forum</div>
+            <div class="community-tab" onclick="switchCommunityTab('gym')">Gym Freaks</div>
+            <div class="community-tab" onclick="switchCommunityTab('health')">Health Freaks</div>
+            <div class="community-tab" onclick="switchCommunityTab('challenges')">Challenges</div>
+            <div class="community-tab" onclick="switchCommunityTab('stories')">Success Stories</div>
+        </div>
+
+        <div class="community-content active" id="forum">
+            <div class="forum-posts">
+                <div class="forum-post">
+                    <div class="post-header">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="post-avatar">
+                        <div class="post-info">
+                            <div class="post-author">Alex Johnson</div>
+                            <div class="post-time">2 hours ago</div>
+                        </div>
+                    </div>
+                    <h3 class="post-title">Best post-workout meals for muscle recovery?</h3>
+                    <p class="post-content">I've been hitting the gym hard lately and want to optimize my recovery. What are your go-to post-workout meals? I'm looking for something high in protein but not too heavy.</p>
+                    <div class="post-actions">
+                        <div class="post-action">
+                            <i class="fas fa-thumbs-up"></i> 24
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-comment"></i> 12
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-share"></i> Share
+                        </div>
+                    </div>
+                </div>
+
+                <div class="forum-post">
+                    <div class="post-header">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="post-avatar">
+                        <div class="post-info">
+                            <div class="post-author">Sarah Miller</div>
+                            <div class="post-time">5 hours ago</div>
+                        </div>
+                    </div>
+                    <h3 class="post-title">Meal prep ideas for busy professionals</h3>
+                    <p class="post-content">As a busy professional, I struggle to find time to cook healthy meals during the week. Looking for meal prep ideas that are nutritious, easy to make, and can last several days in the fridge.</p>
+                    <div class="post-actions">
+                        <div class="post-action">
+                            <i class="fas fa-thumbs-up"></i> 18
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-comment"></i> 8
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-share"></i> Share
+                        </div>
+                    </div>
+                </div>
+
+                <div class="forum-post">
+                    <div class="post-header">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="User" class="post-avatar">
+                        <div class="post-info">
+                            <div class="post-author">Mike Chen</div>
+                            <div class="post-time">1 day ago</div>
+                        </div>
+                    </div>
+                    <h3 class="post-title">How to reduce food waste in a single-person household?</h3>
+                    <p class="post-content">Living alone, I find it challenging to buy groceries without ending up with food waste. Fresh produce often goes bad before I can use it all. Any tips for reducing waste as a single person?</p>
+                    <div class="post-actions">
+                        <div class="post-action">
+                            <i class="fas fa-thumbs-up"></i> 32
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-comment"></i> 15
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-share"></i> Share
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="community-content" id="gym">
+            <div style="background-color: var(--white); border-radius: 10px; padding: 2rem; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1.5rem;">High-Protein Meal Plans</h3>
+                <p style="color: #7f8c8d; margin-bottom: 1.5rem;">Optimized for muscle growth and recovery</p>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1.5rem;">
+                        <h4 style="margin-bottom: 1rem;">Bulking Plan (3,500 cal)</h4>
+                        <div style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 180g</div>
+                        <div style="margin-bottom: 0.5rem;"><strong>Carbs:</strong> 420g</div>
+                        <div style="margin-bottom: 1rem;"><strong>Fat:</strong> 120g</div>
+                        <button class="btn btn-primary" style="width: 100%;">View Plan</button>
+                    </div>
+
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1.5rem;">
+                        <h4 style="margin-bottom: 1rem;">Cutting Plan (2,200 cal)</h4>
+                        <div style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 160g</div>
+                        <div style="margin-bottom: 0.5rem;"><strong>Carbs:</strong> 180g</div>
+                        <div style="margin-bottom: 1rem;"><strong>Fat:</strong> 80g</div>
+                        <button class="btn btn-primary" style="width: 100%;">View Plan</button>
+                    </div>
+
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1.5rem;">
+                        <h4 style="margin-bottom: 1rem;">Maintenance Plan (2,800 cal)</h4>
+                        <div style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 140g</div>
+                        <div style="margin-bottom: 0.5rem;"><strong>Carbs:</strong> 350g</div>
+                        <div style="margin-bottom: 1rem;"><strong>Fat:</strong> 95g</div>
+                        <button class="btn btn-primary" style="width: 100%;">View Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background-color: var(--white); border-radius: 10px; padding: 2rem; box-shadow: var(--shadow);">
+                <h3 style="margin-bottom: 1.5rem;">Pre & Post Workout Nutrition</h3>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div>
+                        <h4 style="margin-bottom: 1rem; color: var(--primary);">Pre-Workout (30-60 min before)</h4>
+                        <ul style="list-style: none; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Banana with Almond Butter</strong> - 300 cal, 8g protein, 40g carbs, 12g fat
+                            </li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Oatmeal with Protein Powder</strong> - 350 cal, 25g protein, 45g carbs, 8g fat
+                            </li>
+                            <li style="padding: 0.5rem 0;">
+                                <strong>Greek Yogurt with Berries</strong> - 200 cal, 20g protein, 25g carbs, 2g fat
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 style="margin-bottom: 1rem; color: var(--secondary);">Post-Workout (Within 30-45 min)</h4>
+                        <ul style="list-style: none; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Protein Shake with Banana</strong> - 320 cal, 30g protein, 40g carbs, 5g fat
+                            </li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Grilled Chicken & Sweet Potato</strong> - 400 cal, 35g protein, 45g carbs, 8g fat
+                            </li>
+                            <li style="padding: 0.5rem 0;">
+                                <strong>Egg Whites & Whole Grain Toast</strong> - 280 cal, 25g protein, 30g carbs, 6g fat
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                    <h4 style="margin-bottom: 1rem;">Supplement Guide</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                        <div>
+                            <strong>Whey Protein</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">20-30g post-workout for muscle recovery</p>
+                        </div>
+                        <div>
+                            <strong>Creatine</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">5g daily for strength and power</p>
+                        </div>
+                        <div>
+                            <strong>BCAAs</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">5-10g during workout for endurance</p>
+                        </div>
+                        <div>
+                            <strong>Beta-Alanine</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">3-5g pre-workout for performance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="community-content" id="health">
+            <div style="background-color: var(--white); border-radius: 10px; padding: 2rem; box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1.5rem;">Balanced Diet Plans</h3>
+                <p style="color: #7f8c8d; margin-bottom: 1.5rem;">Nutritionally complete plans for overall health</p>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1.5rem;">
+                        <h4 style="margin-bottom: 1rem;">Mediterranean Diet</h4>
+                        <div style="margin-bottom: 0.5rem;"><strong>Calories:</strong> 2,000</div>
+                        <div style="margin-bottom: 0.5rem;"><strong>Focus:</strong> Heart health</div>
+                        <div style="margin-bottom: 1rem;"><strong>Key foods:</strong> Fish, olive oil, nuts, vegetables</div>
+                        <button class="btn btn-primary" style="width: 100%;">View Plan</button>
+                    </div>
+
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1.5rem;">
+                        <h4 style="margin-bottom: 1rem;">Plant-Based Diet</h4>
+                        <div style="margin-bottom: 0.5rem;"><strong>Calories:</strong> 1,900</div>
+                        <div style="margin-bottom: 0.5rem;"><strong>Focus:</strong> Sustainability</div>
+                        <div style="margin-bottom: 1rem;"><strong>Key foods:</strong> Legumes, whole grains, vegetables</div>
+                        <button class="btn btn-primary" style="width: 100%;">View Plan</button>
+                    </div>
+
+                    <div style="border: 1px solid #ecf0f1; border-radius: 10px; padding: 1.5rem;">
+                        <h4 style="margin-bottom: 1rem;">DASH Diet</h4>
+                        <div style="margin-bottom: 0.5rem;"><strong>Calories:</strong> 2,100</div>
+                        <div style="margin-bottom: 0.5rem;"><strong>Focus:</strong> Blood pressure</div>
+                        <div style="margin-bottom: 1rem;"><strong>Key foods:</strong> Low sodium, fruits, vegetables, lean protein</div>
+                        <button class="btn btn-primary" style="width: 100%;">View Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background-color: var(--white); border-radius: 10px; padding: 2rem; box-shadow: var(--shadow);">
+                <h3 style="margin-bottom: 1.5rem;">Mindful Eating & Meditation</h3>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div>
+                        <h4 style="margin-bottom: 1rem; color: var(--primary);">Mindful Eating Practices</h4>
+                        <ul style="list-style: none; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Eat slowly</strong> - Take at least 20 minutes for each meal
+                            </li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Eliminate distractions</strong> - No screens while eating
+                            </li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Engage all senses</strong> - Notice colors, smells, textures, flavors
+                            </li>
+                            <li style="padding: 0.5rem 0;">
+                                <strong>Listen to hunger cues</strong> - Eat when hungry, stop when satisfied
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 style="margin-bottom: 1rem; color: var(--secondary);">Meditation Techniques</h4>
+                        <ul style="list-style: none; margin-bottom: 1.5rem;">
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Body scan</strong> - 10-minute practice before meals
+                            </li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Breathing exercises</strong> - 5 deep breaths before eating
+                            </li>
+                            <li style="padding: 0.5rem 0; border-bottom: 1px solid #ecf0f1;">
+                                <strong>Gratitude practice</strong> - Reflect on food sources
+                            </li>
+                            <li style="padding: 0.5rem 0;">
+                                <strong>Mindful walking</strong> - 10-minute walk after meals
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 10px;">
+                    <h4 style="margin-bottom: 1rem;">Stress-Reducing Foods</h4>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                        <div>
+                            <strong>Dark Chocolate</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">Contains magnesium to reduce stress hormones</p>
+                        </div>
+                        <div>
+                            <strong>Avocados</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">Rich in B vitamins for stress relief</p>
+                        </div>
+                        <div>
+                            <strong>Blueberries</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">Antioxidants combat stress-related damage</p>
+                        </div>
+                        <div>
+                            <strong>Green Tea</strong>
+                            <p style="color: #7f8c8d; font-size: 0.9rem;">L-theanine promotes relaxation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="community-content" id="challenges">
+            <div class="challenges">
+                <div class="challenge-card">
+                    <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="No Sugar Challenge" class="challenge-img">
+                    <div class="challenge-content">
+                        <h3 class="challenge-title">30-Day No Sugar Challenge</h3>
+                        <p class="challenge-description">Eliminate added sugars from your diet for 30 days to reset your palate and improve health.</p>
+                        <div class="challenge-progress">
+                            <div class="challenge-progress-bar">
+                                <div class="challenge-progress-value" style="width: 40%;"></div>
+                            </div>
+                        </div>
+                        <div class="challenge-stats">
+                            <div>12/30 days</div>
+                            <div>1,245 participants</div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Join Challenge</button>
+                    </div>
+                </div>
+
+                <div class="challenge-card">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Veggie Challenge" class="challenge-img">
+                    <div class="challenge-content">
+                        <h3 class="challenge-title">21-Day Veggie Challenge</h3>
+                        <p class="challenge-description">Eat at least 5 servings of vegetables every day for 21 days to boost nutrient intake.</p>
+                        <div class="challenge-progress">
+                            <div class="challenge-progress-bar">
+                                <div class="challenge-progress-value" style="width: 65%;"></div>
+                            </div>
+                        </div>
+                        <div class="challenge-stats">
+                            <div>14/21 days</div>
+                            <div>892 participants</div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Join Challenge</button>
+                    </div>
+                </div>
+
+                <div class="challenge-card">
+                    <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Hydration Challenge" class="challenge-img">
+                    <div class="challenge-content">
+                        <h3 class="challenge-title">14-Day Hydration Challenge</h3>
+                        <p class="challenge-description">Drink at least 8 glasses of water daily for two weeks to improve hydration and energy.</p>
+                        <div class="challenge-progress">
+                            <div class="challenge-progress-bar">
+                                <div class="challenge-progress-value" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="challenge-stats">
+                            <div>12/14 days</div>
+                            <div>1,567 participants</div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Join Challenge</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="community-content" id="stories">
+            <div class="success-stories">
+                <div class="story-card">
+                    <div class="story-header">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Success Story" class="story-img">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="User" class="story-avatar">
+                    </div>
+                    <div class="story-content">
+                        <h4 class="story-name">James Wilson</h4>
+                        <div class="story-result">Lost 40 lbs in 6 months</div>
+                        <p class="story-quote">FoodieGuide completely transformed my relationship with food. The meal planning feature helped me stay on track, and the community support kept me motivated when I wanted to give up.</p>
+                    </div>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-header">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b504d8c8bf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Success Story" class="story-img">
+                        <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="User" class="story-avatar">
+                    </div>
+                    <div class="story-content">
+                        <h4 class="story-name">Emily Rodriguez</h4>
+                        <div class="story-result">Gained 15 lbs of muscle in 4 months</div>
+                        <p class="story-quote">As someone who struggled to eat enough to support my fitness goals, FoodieGuide's high-protein meal plans and tracking features were game-changers. I finally achieved the physique I've always wanted.</p>
+                    </div>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-header">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Success Story" class="story-img">
+                        <img src="https://randomuser.me/api/portraits/men/29.jpg" alt="User" class="story-avatar">
+                    </div>
+                    <div class="story-content">
+                        <h4 class="story-name">Michael Chen</h4>
+                        <div class="story-result">Improved energy and digestion</div>
+                        <p class="story-quote">I wasn't looking to lose weight, but I wanted to feel better. FoodieGuide helped me identify food intolerances and create a balanced diet that eliminated my digestive issues and boosted my energy levels.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us + Contact Section -->
+    <section id="about">
+        <h2 class="section-title">About Us</h2>
+        <p class="section-subtitle">Our mission and team</p>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Helping People Build Healthy Habits Through Smart Food Tech</h2>
+                <p>FoodieGuide was founded with a simple mission: to make healthy eating accessible, enjoyable, and sustainable for everyone. We believe that nutrition shouldn't be complicated or restrictive, but rather an empowering journey towards better
+                    health.</p>
+                <p>Our team of nutritionists, fitness experts, and tech enthusiasts came together to create a platform that combines scientific knowledge with user-friendly design. We're passionate about helping people achieve their health goals, whether
+                    that's losing weight, building muscle, or simply developing a healthier relationship with food.</p>
+                <p>Join thousands of users who have transformed their lives with FoodieGuide. Your journey to better health starts here.</p>
+                <button class="btn btn-primary">Learn More About Our Mission</button>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Team working">
+            </div>
+        </div>
+
+        <div class="team">
+            <h3 style="margin-bottom: 2rem;">Our Team</h3>
+            <div class="team-members">
+                <div class="team-member">
+                    <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Team Member" class="member-avatar">
+                    <h4 class="member-name">Sarah Johnson</h4>
+                    <div class="member-position">CEO & Founder</div>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Team Member" class="member-avatar">
+                    <h4 class="member-name">Michael Chen</h4>
+                    <div class="member-position">Head of Nutrition</div>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Team Member" class="member-avatar">
+                    <h4 class="member-name">Emily Rodriguez</h4>
+                    <div class="member-position">Lead Developer</div>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Team Member" class="member-avatar">
+                    <h4 class="member-name">David Wilson</h4>
+                    <div class="member-position">Fitness Director</div>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3 style="margin-bottom: 1.5rem;">Contact Us</h3>
+            <p style="color: #7f8c8d; margin-bottom: 1.5rem;">Have questions or feedback? We'd love to hear from you!</p>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" class="form-control" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" class="form-control" placeholder="Your email">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Subject</label>
+                <input type="text" class="form-control" placeholder="Subject">
+            </div>
+
+            <div class="form-group">
+                <label>Message</label>
+                <textarea class="form-textarea" placeholder="Your message"></textarea>
+            </div>
+
+            <button class="btn btn-primary">Send Message</button>
+        </div>
+
+        <div class="faqs">
+            <h3 style="margin-bottom: 2rem;">Frequently Asked Questions</h3>
+            <div class="faq-items">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        How accurate is the nutritional information?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Our nutritional information is sourced from USDA databases and regularly updated by our team of nutritionists. While we strive for accuracy, variations can occur based on specific brands and preparation methods.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Can I use FoodieGuide if I have dietary restrictions?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely! FoodieGuide offers customizable meal plans for various dietary needs including vegetarian, vegan, gluten-free, dairy-free, keto, paleo, and more. You can set your preferences in your profile.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Is my data secure and private?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we take data privacy seriously. All your personal information is encrypted and stored securely. We never share your data with third parties without your explicit consent.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        How does the AI assistant work?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Our AI assistant analyzes your food logs, goals, and preferences to provide personalized recommendations. It learns from your patterns and offers suggestions to help you stay on track with your health goals.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        Can I sync FoodieGuide with my fitness tracker?
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, FoodieGuide integrates with popular fitness trackers including Fitbit, Apple Health, Google Fit, and Garmin. This allows for a more comprehensive view of your health and fitness journey.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('login-modal')">&times;</span>
+            <h2 style="margin-bottom: 1.5rem;">Login to FoodieGuide</h2>
+            <form>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" class="form-control" placeholder="Your email">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" class="form-control" placeholder="Your password">
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 1.5rem;">
+                    <div>
+                        <input type="checkbox" id="remember-me">
+                        <label for="remember-me">Remember me</label>
+                    </div>
+                    <a href="#" style="color: var(--primary);">Forgot password?</a>
+                </div>
+                <button type="button" class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;">Login</button>
+            </form>
+            <div class="social-login">
+                <button class="btn btn-google">
+                    <i class="fab fa-google"></i> Google
+                </button>
+                <button class="btn btn-facebook">
+                    <i class="fab fa-facebook-f"></i> Facebook
+                </button>
+            </div>
+            <div class="form-switch">
+                Don't have an account? <a href="#" onclick="switchModal('login-modal', 'signup-modal')">Sign Up</a>
+            </div>
+            <div style="text-align: center; margin-top: 1.5rem;">
+                <button class="btn btn-secondary" onclick="guestLogin()">Continue as Guest</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div class="modal" id="signup-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('signup-modal')">&times;</span>
+            <h2 style="margin-bottom: 1.5rem;">Create Your FoodieGuide Account</h2>
+            <form>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" class="form-control" placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" class="form-control" placeholder="Your email">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" class="form-control" placeholder="Create a password">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" class="form-control" placeholder="Your age">
+                    </div>
+                    <div class="form-group">
+                        <label>Activity Level</label>
+                        <select class="form-control">
+                            <option>Sedentary</option>
+                            <option>Lightly Active</option>
+                            <option>Moderately Active</option>
+                            <option>Very Active</option>
+                            <option>Extremely Active</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Goals</label>
+                    <select class="form-control">
+                        <option>Lose Weight</option>
+                        <option>Gain Muscle</option>
+                        <option>Maintain Weight</option>
+                        <option>Improve Overall Health</option>
+                    </select>
+                </div>
+                <button type="button" class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;">Sign Up</button>
+            </form>
+            <div class="social-login">
+                <button class="btn btn-google">
+                    <i class="fab fa-google"></i> Google
+                </button>
+                <button class="btn btn-facebook">
+                    <i class="fab fa-facebook-f"></i> Facebook
+                </button>
+            </div>
+            <div class="form-switch">
+                Already have an account? <a href="#" onclick="switchModal('signup-modal', 'login-modal')">Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Assistant -->
+    <div class="ai-assistant">
+        <button class="ai-toggle" onclick="toggleAIChat()">
+            <i class="fas fa-robot"></i>
+        </button>
+        <div class="ai-chat" id="ai-chat">
+            <div class="ai-header">
+                <div class="ai-title">
+                    <i class="fas fa-robot"></i> FoodieGuide AI
+                </div>
+                <button class="ai-close" onclick="toggleAIChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="ai-messages" id="ai-messages">
+                <div class="ai-message bot">
+                    Hi there! I'm your FoodieGuide AI assistant. How can I help you with your nutrition goals today?
+                </div>
+            </div>
+            <div class="ai-input-container">
+                <input type="text" class="ai-input" placeholder="Type your message..." id="ai-input">
+                <button class="ai-send" onclick="sendAIMessage()">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <div class="notification-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="notification-content">
+            <div class="notification-title">Success</div>
+            <div class="notification-message">Your action was completed successfully!</div>
+        </div>
+        <button class="notification-close" onclick="hideNotification()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
